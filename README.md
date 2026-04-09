@@ -143,3 +143,14 @@ This project uses **JUnit Jupiter** for unit tests and **JaCoCo** for code cover
 ```sh
 mvn test
 ```
+
+# Student Submission: Hasib Pulok (7911988)
+**Course:** COMP 3350 (A02) | **Instructor:** Lauren Himbeault
+
+This repository contains the modified legacy Sudoku system for Activities 1-6. 
+Full details, architectural analysis, and screenshots are provided in the attached PDF report.
+
+### Quick Start
+* **Build:** `mvn clean install`
+* **Run App:** `mvn javafx:run -pl View`
+* **Run Tests:** `mvn test`
