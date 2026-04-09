@@ -8,7 +8,7 @@ public class PolishAuthorsResourceBundle extends ListResourceBundle {
     protected Object[][] getContents() {
         return new Object[][] {
                 { "university", "Politechnika Łódzka" },
-                { "247026", "Oskar Kacprzak" },
+                { "247026", "Hasib Pulok" },
                 { "247027", "Wojciech Kapica" },
         };
 
